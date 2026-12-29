@@ -78,7 +78,7 @@ Comparisons:
 - [GSA CALC+](https://buy.gsa.gov/pricing/) - Labor category rates from GSA schedule contracts, useful for pricing services.
 - [CPARS](https://www.cpars.gov/) - Contractor performance assessments (contractors can view their own).
 - [SBA Small Business Procurement Scorecard](https://www.sba.gov/document/support-small-business-procurement-scorecard-overview) - Agency small business goaling results.
-- [US Federal Contracts Joined Dataset (Lanternway Digital)](https://lanternwaydigital.com/data/?utm_source=github&utm_medium=referral&utm_campaign=dh-202612-b2b) - Paid FY2026 prime contract awards joined to recipient entities by UEI, with a 6,354,846-row modification changelog.
+- [US Federal Contracts Joined Dataset (Lanternway Digital)](https://lanternwaydigital.com/data/) - FY2026 prime contract awards joined to recipient entities by UEI, with a 6.35M-row modification changelog; paid, free samples.
 
 ## Regulations
 
